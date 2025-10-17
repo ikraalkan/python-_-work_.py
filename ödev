@@ -1,0 +1,27 @@
+ad = "ikra"
+print("Merhaba", ad)
+
+x, y = 10, 20
+print(x * y)
+
+number = 50
+Number = 100
+print(number + Number)
+
+a = b = c = 5
+print(a + b + c)
+
+x = 2.5
+print(type(x))
+
+a = "25"
+print(int(a) + 5)
+
+isim = " ikra alkan"
+print(isim[0:3])
+
+kelime = "Python Dersi"
+print(kelime.lower())
+
+puan = 88.9
+print(f"Ortalaman: {puan:.0f}")
